@@ -10,8 +10,9 @@ Only the latest release of Karis-NAS receives security updates and bug fixes:
 
 | Version | Supported          | Status             |
 | ------- | ------------------ | ------------------ |
-| 1.0.x   | :white_check_mark: | Active / Current   |
-| < 1.0   | :x:                | Deprecated / EOL   |
+| 27.0   | 🚧: | Currently in Development   |
+| 1.0   | :white_check_mark: | Active / Current   |
+
 
 ---
 
